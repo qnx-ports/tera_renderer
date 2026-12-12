@@ -11,3 +11,8 @@ clap = { version = "4.4.11", features = ["derive"] }
 
 [profile.release]
 opt-level = 'z'
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.2.62" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs.git", branch = "qnx-0.2.17" }
